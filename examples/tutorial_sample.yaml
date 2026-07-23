@@ -1,0 +1,24 @@
+# Small tutorial sample included with this repository.
+# This uses NPZ files instead of the 6 GB full-FOV SAV.
+
+full_input: "../tutorial_data/hrieuv174_20221029_full_sample.npz"
+full_var: "data1"
+
+cut_input: "../tutorial_data/hrieuv174_20221029_cut_sample.npz"
+cut_var: "cut"
+
+output_dir: "../outputs/tutorial_sample"
+output_prefix: "tutorial_hrieuv174_of"
+
+reference_frame_index: 30
+downsample: 2
+border_full: 8
+
+# Mask coordinates are in sample cut coordinates.
+event_mask:
+  rectangle_xyxy: [32, 42, 95, 118]
+  ellipse_xyrr: [64, 80, 39, 44]
+
+max_correction_pix: 2.0
+trend_sigma_frames: 6.0
+diagnostic_fractions: [0.10, 0.30, 0.70, 0.90]

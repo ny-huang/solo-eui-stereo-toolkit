@@ -1,0 +1,27 @@
+# Full 2022-10-29 HRI 174 optical-flow configuration.
+# Paths are repository-relative examples; replace them with your local SAV files.
+
+full_input: "data/hrieuv174_rough_common_fov.sav"
+full_var: "data1"
+
+cut_input: "data/hrieuv174_science_cut.sav"
+cut_var: "cut"
+
+output_dir: "../outputs/project_20221029"
+output_prefix: "hrieuv174_fullfov_of"
+
+# Human frame 260 is Python index 259.  This frame locates the science cut
+# within the full FOV; it is not the absolute HRI-FSI pointing reference.
+reference_frame_index: 259
+
+downsample: 4
+border_full: 32
+
+# Event mask coordinates are in the 301 x 301 science-cut frame.
+event_mask:
+  rectangle_xyxy: [65, 85, 190, 235]
+  ellipse_xyrr: [128, 160, 78, 88]
+
+max_correction_pix: 3.0
+trend_sigma_frames: 18.0
+diagnostic_fractions: [0.10, 0.30, 0.70, 0.90]

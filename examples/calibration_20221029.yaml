@@ -1,0 +1,29 @@
+dataset: "Solar Orbiter EUI HRI 174 / FSI 174 and SDO AIA 171"
+date: "2022-10-29"
+
+absolute_hri_fsi_registration:
+  hri_reference_file: "solo_L2_eui-hrieuv174-image_20221029T191050187_V01.fits"
+  fsi_reference_file: "solo_L2_eui-fsi174-image_20221029T191050193_V01.fits"
+  hri_minus_fsi_time_sec: -0.0099999905
+  hri_crop_xyxy_zero_based_inclusive: [1200, 1000, 1400, 1200]
+  shift_applied_to_fsi_on_hri_grid_xy_pix: [-7.0, -13.0]
+  hri_wcs_correction_xy_pix: [7.0, 13.0]
+  hri_hpc_correction_xy_arcsec: [3.1837579, 6.5294439]
+  normalized_correlation: 0.92143735
+
+optical_flow:
+  shift_csv: "data/hrieuv174_20221029_of_shifts.csv"
+  sequence_start: "19:00"
+  sequence_end: "19:30"
+  row_count: 360
+  x_column: "fullfov_of_correction_x_pix"
+  y_column: "fullfov_of_correction_y_pix"
+  apply_relative_to_reference: true
+
+stereo:
+  ray_sign_mode: 0
+  aia_x_offset_pix: 0.0
+  aia_y_offset_pix: 0.0
+  sigma_pix: 1.0
+  nmc: 500
+  aia_prep_default: true

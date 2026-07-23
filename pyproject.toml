@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solo-eui-stereo-toolkit"
+version = "0.1.0"
+description = "Solar Orbiter EUI jitter stabilization, HRI-FSI registration, and EUI-AIA stereo-height tools."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-python-headless",
+  "astropy",
+  "matplotlib",
+  "imageio",
+  "pillow",
+  "pyyaml",
+  "tifffile",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+notebook = ["jupyter"]
+
+[project.scripts]
+solo-of-stabilize = "solo_of_stabilizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
