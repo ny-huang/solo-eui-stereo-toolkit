@@ -17,6 +17,8 @@ The full technical handoff is in
 [docs/HANDOFF.md](docs/HANDOFF.md).  The exact 2022-10-29 calibration
 record is in [docs/CALIBRATION_20221029.md](docs/CALIBRATION_20221029.md).
 
+The archived [2022-10-29 tie-point catalog](data/tiepoints/README.md) includes all 39 measured points and the frozen 37-point paper selection.
+
 ## Scientific workflow
 
 ```text
